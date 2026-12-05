@@ -1,0 +1,12 @@
+apiVersion: route.openshift.io/v1
+kind: Route
+metadata:
+  name: hello-app
+  labels:
+    app: hello-app
+spec:
+  to:
+    kind: Service
+    name: hello-app
+  port:
+    targetPort: 8080
